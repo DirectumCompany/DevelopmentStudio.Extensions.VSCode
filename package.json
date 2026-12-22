@@ -2,7 +2,7 @@
   "name": "development-studio-vscode-extension",
   "displayName": "Development Studio",
   "description": "Development Studio Extension for VS Code",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "publisher": "sungero",
   "icon": "assets/images/ds-icon.png",
   "engines": {
@@ -120,27 +120,26 @@
     "@types/mocha": "10.0.10",
     "@types/node": "26.6.5",
     "@types/vscode": "1.89.0",
-    "@typescript-eslint/parser": "8.72.0",
-    "@vscode/test-cli": "0.0.15",
+    "@typescript-eslint/parser": "8.76.0",
+    "@vscode/test-cli": "0.0.16",
     "@vscode/test-electron": "3.1.0",
-    "@vscode/vsce": "4.0.0",
+    "@vscode/vsce": "4.1.1",
     "copy-webpack-plugin": "14.0.0",
-    "eslint": "10.13.0",
+    "eslint": "10.17.0",
     "eslint-config-prettier": "10.1.8",
     "eslint-import-resolver-typescript": "4.4.5",
-    "eslint-plugin-import-x": "4.17.1",
+    "eslint-plugin-import-x": "4.20.4",
     "eslint-plugin-jsdoc": "65.4.1",
     "jiti": "2.7.0",
     "ts-loader": "9.6.2",
     "tsx": "4.23.15",
     "typescript": "6.0.3",
     "typescript-eslint": "8.72.0",
-    "webpack": "5.112.2",
-    "webpack-cli": "7.2.3"
+    "webpack": "5.114.2",
+    "webpack-cli": "7.3.3"
   },
   "overrides": {
-    "diff": "8.0.4",
-    "serialize-javascript": "7.1.4",
-    "brace-expansion": "5.0.12"
+    "minimatch": "11.0.21",
+    "glob": "14.0.9"
   }
 }
